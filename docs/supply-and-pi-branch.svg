@@ -1,0 +1,52 @@
+<svg width="680" height="390" viewBox="0 0 680 390" role="img" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="12">
+<style>svg{color:#24292f}@media (prefers-color-scheme:dark){svg{color:#e6edf3}}</style>
+<title>Supply, trunk and a Pi branch with fuse, always-on P-MOSFET and local capacitors</title>
+<rect x="136" y="30" width="430" height="130" rx="8" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="148" y="46" fill="currentColor">Closed enclosure, PE bonded</text>
+<g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M116 90H156"/><path d="M220 90H250"/><path d="M440 90H480"/><path d="M550 90H640V180"/>
+<path d="M80 180H640"/>
+<path d="M300 120V140"/><path d="M286 140H314"/><path d="M291 144H309"/><path d="M296 148H304"/>
+<path d="M480 180V152"/><path d="M468 152H492"/><path d="M468 146H492"/><path d="M480 146V126"/><path d="M466 126H494"/><path d="M471 122H489"/><path d="M476 118H484"/>
+<path d="M80 180V240H110"/><path d="M194 240H240"/><path d="M350 240H470"/>
+<path d="M295 268V292"/><path d="M283 292H307"/><path d="M288 296H302"/><path d="M293 300H297"/>
+<path d="M410 240V264"/><path d="M402 264H418"/><path d="M402 270H418"/><path d="M410 270V290"/><path d="M410 290V296"/><path d="M400 296H420"/><path d="M404 300H416"/><path d="M408 304H412"/>
+<path d="M450 240V264"/><path d="M442 264H458"/><path d="M442 270H458"/><path d="M450 270V290"/><path d="M450 290V296"/><path d="M440 296H460"/><path d="M444 300H456"/><path d="M448 304H452"/>
+<path d="M545 268V288"/><path d="M531 288H559"/><path d="M536 292H554"/><path d="M541 296H549"/>
+</g>
+<g fill="currentColor"><circle cx="80" cy="180" r="3"/><circle cx="480" cy="180" r="3"/><circle cx="410" cy="240" r="3"/><circle cx="450" cy="240" r="3"/></g>
+<rect x="20" y="62" width="96" height="56" rx="6" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="68" y="82" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#2C2C2A">230 V AC</text>
+<text x="68" y="100" text-anchor="middle" dominant-baseline="central" fill="#444441">L  N  PE</text>
+<rect x="156" y="76" width="64" height="28" rx="4" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="188" y="90" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#633806">F0 T2A</text>
+<rect x="250" y="60" width="190" height="60" rx="6" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="345" y="79" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#2C2C2A">S-100-5</text>
+<text x="345" y="101" text-anchor="middle" dominant-baseline="central" fill="#444441">5 V 20 A, trim to 5.15 V</text>
+<text x="446" y="82" fill="currentColor">V+</text>
+<text x="312" y="134" fill="currentColor">V−</text>
+<rect x="480" y="76" width="70" height="28" rx="4" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="515" y="90" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#633806">F1 15 A</text>
+<text x="468" y="136" text-anchor="end" fill="currentColor">C1 1000 µF</text>
+<text x="340" y="171" text-anchor="middle" fill="currentColor">+5 V rail, 16 AWG</text>
+<text x="636" y="198" text-anchor="end" fill="currentColor">to the other branches</text>
+<rect x="110" y="226" width="84" height="28" rx="4" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="152" y="240" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#633806">F2 3.15 A</text>
+<rect x="240" y="212" width="110" height="56" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="295" y="231" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#085041">Q101 / Q201</text>
+<text x="295" y="251" text-anchor="middle" dominant-baseline="central" fill="#0F6E56">AO4407A, always on</text>
+<text x="232" y="232" text-anchor="end" fill="currentColor">S</text>
+<text x="358" y="232" fill="currentColor">D</text>
+<text x="303" y="284" fill="currentColor">G</text>
+<text x="285" y="300" text-anchor="end" fill="currentColor">gate to GND via jumper</text>
+<text x="372" y="232" fill="currentColor">5 V out</text>
+<text x="398" y="270" text-anchor="end" fill="currentColor">C2</text>
+<text x="438" y="270" text-anchor="end" fill="currentColor">C3</text>
+<rect x="470" y="212" width="150" height="56" rx="6" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="545" y="231" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#2C2C2A">Raspberry Pi 3/4</text>
+<text x="545" y="251" text-anchor="middle" dominant-baseline="central" fill="#444441">USB-C / micro-USB pigtail</text>
+<text x="545" y="314" text-anchor="middle" fill="currentColor">common GND, thick wire</text>
+<text x="40" y="340" fill="currentColor">Pi branch, used 4×. The sensors branch is the same without C2 / C3 (fuse 1.6-2 A, USB-A socket).</text>
+<text x="40" y="358" fill="currentColor">Q101 / Q201 on every branch; gate tied to GND by a jumper where no driver Q102 / Q202 is fitted.</text>
+<text x="40" y="376" fill="currentColor">Each PCB carries two branches; 3 PCBs give 6 branches.</text>
+</svg>

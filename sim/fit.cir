@@ -1,0 +1,41 @@
+AO4407A model check against datasheet points
+* SPDX-FileCopyrightText: 2026 Thomas Mohaupt
+* SPDX-License-Identifier: MIT
+.param vth=-2.3 vthn=2.1
+.include models.inc
+Vgs g 0 -10
+Vds d 0 -0.12
+M1 d g 0 AO4407A
+.control
+alter Vgs dc=-20
+alter Vds dc=-0.102
+op
+echo "Vgs -20 Vds -0.102 (want Id about -12 A)"
+print i(Vds)
+alter Vgs dc=-10
+alter Vds dc=-0.12
+op
+echo "Vgs -10 Vds -0.12 (want -12 A)"
+print i(Vds)
+alter Vgs dc=-6
+alter Vds dc=-0.127
+op
+echo "Vgs -6 Vds -0.127 (want -10 A)"
+print i(Vds)
+alter Vgs dc=-4.55
+alter Vds dc=-0.05
+op
+echo "Vgs -4.55 Vds -0.05 (no datasheet value)"
+print i(Vds)
+alter Vgs dc=-3.2
+alter Vds dc=-5
+op
+echo "Vgs -3.2 Vds -5 sat"
+print i(Vds)
+alter Vgs dc=-3.75
+op
+echo "Vgs -3.75 Vds -5 (Fig 2 region)"
+print i(Vds)
+quit
+.endc
+.end

@@ -1,0 +1,61 @@
+--- turn-on, nominal
+RevD 1A ipk=9.069 rail=4.533 t_start=0.45ms t45=0.76ms vout=4.877 vsg=4.446 vdrop=0.016 Ppk=17.994 E=5.0mJ
+RevE 1A ipk=2.240 rail=4.887 t_start=4.04ms t45=5.66ms vout=4.877 vsg=4.448 vdrop=0.016 Ppk=4.684 E=7.9mJ
+RevE no load ipk=1.673 rail=4.916 t_start=4.01ms t45=5.42ms vout=4.999 vsg=4.545 vdrop=0.000 Ppk=4.144 E=5.5mJ
+RevE 3A ipk=3.501 rail=4.824 t_start=4.10ms t45=6.27ms vout=4.645 vsg=4.267 vdrop=0.049 Ppk=5.951 E=18.7mJ
+--- turn-on corners RevE, 3A
+-1.7 34m ipk=3.954 rail=4.801 t_start=2.85ms t45=4.41ms vout=4.720 vsg=4.329 vdrop=0.042 Ppk=6.954 E=16.6mJ
+-1.7 105m ipk=3.664 rail=4.816 t_start=2.87ms t45=5.47ms vout=4.537 vsg=4.162 vdrop=0.042 Ppk=6.405 E=15.8mJ
+-3.0 34m ipk=3.193 rail=4.840 t_start=6.12ms t45=9.52ms vout=4.700 vsg=4.330 vdrop=0.064 Ppk=5.110 E=24.6mJ
+-3.0 105m ipk=2.971 rail=4.851 t_start=6.14ms t45=14.54ms vout=4.513 vsg=4.164 vdrop=0.068 Ppk=4.754 E=24.7mJ
+tolerance: C105 -10%, R106 -5%, Vth -3: ipk=1.859 rail=4.907 t_start=5.65ms t45=7.84ms vout=4.873 vsg=4.468 vdrop=0.020 Ppk=3.824 E=8.7mJ
+tolerance: C105 -10%, R106 -5%, Vth -1.7: ipk=2.850 rail=4.857 t_start=2.65ms t45=3.82ms vout=4.879 vsg=4.468 vdrop=0.014 Ppk=5.902 E=7.2mJ
+stiff supply 10m,100n: ipk=2.318 rail=4.977 t_start=4.03ms t45=5.60ms vout=4.915 vsg=4.483 vdrop=0.016 Ppk=4.862 E=8.0mJ
+--- hot plug
+on rise=1e-06 vth=-1.7 ipk=2.651 vsg_early=0.709 ipk_early=0.416 rail=3.640 vout=4.878 t45=3.59ms
+on rise=1e-06 vth=-2.3 ipk=2.240 vsg_early=0.709 ipk_early=0.416 rail=3.640 vout=4.877 t45=5.16ms
+on rise=1e-05 vth=-1.7 ipk=2.651 vsg_early=0.711 ipk_early=0.042 rail=4.867 vout=4.878 t45=3.60ms
+on rise=1e-05 vth=-2.3 ipk=2.240 vsg_early=0.711 ipk_early=0.042 rail=4.887 vout=4.877 t45=5.17ms
+on rise=0.0001 vth=-1.7 ipk=2.651 vsg_early=0.733 ipk_early=0.004 rail=4.867 vout=4.878 t45=3.66ms
+on rise=0.0001 vth=-2.3 ipk=2.240 vsg_early=0.733 ipk_early=0.004 rail=4.887 vout=4.877 t45=5.23ms
+on rise=0.001 vth=-1.7 ipk=2.651 vsg_early=0.953 ipk_early=0.001 rail=4.867 vout=4.878 t45=4.28ms
+on rise=0.001 vth=-2.3 ipk=2.240 vsg_early=0.953 ipk_early=0.001 rail=4.887 vout=4.877 t45=5.85ms
+RevD on rise=1u ipk=9.073 vsg_early=2.274 ipk_early=0.040 rail=4.532 vout=4.877 t45=0.75ms
+Pi off rise=1u vth-1.7 ipk=0.416 vsg_early=0.596 ipk_early=0.416 rail=3.655 vout=0.000 t45=none
+--- turn-off
+RevE 1A Ppk=0.877 E=10.0mJ t_half=10.39ms t_4V=31.00ms t_0v5=43.75ms end=0.000
+RevD 1A Ppk=0.121 E=0.1mJ t_half=0.66ms t_4V=3.20ms t_0v5=8.12ms end=0.000
+RevE 3A Ppk=3.205 E=43.3mJ t_half=12.09ms t_4V=23.90ms t_0v5=37.57ms end=0.000
+RevD 3A Ppk=1.015 E=1.1mJ t_half=0.68ms t_4V=2.31ms t_0v5=4.10ms end=0.000
+--- Rev D sensitivity to supply resistance, 1A
+RevD stiff 10m,100n, fuse 34m ipk=14.137 rail=4.854 t_start=0.32ms t45=0.52ms vout=4.942 vsg=4.504 vdrop=0.014 Ppk=26.749 E=5.4mJ
+RevE stiff 10m,100n, fuse 34m ipk=2.813 rail=4.972 t_start=2.81ms t45=4.02ms vout=4.942 vsg=4.506 vdrop=0.014 Ppk=5.938 E=7.6mJ
+--- power dropout: input disconnected, then reconnected
+RevE 1A gap=1ms vout_at_reconnect=3.176 vsg_at_reconnect=6.102 ipk=10.191 rail=4.592
+RevE 1A gap=5ms vout_at_reconnect=0.586 vsg_at_reconnect=7.166 ipk=6.274 rail=4.703
+RevE 1A gap=20ms vout_at_reconnect=0.001 vsg_at_reconnect=5.403 ipk=2.238 rail=4.876
+RevE 1A gap=50ms vout_at_reconnect=0.000 vsg_at_reconnect=5.323 ipk=2.238 rail=4.863
+RevE 1A gap=100ms vout_at_reconnect=0.000 vsg_at_reconnect=5.192 ipk=2.238 rail=4.857
+RevE 1A gap=200ms vout_at_reconnect=0.000 vsg_at_reconnect=5.029 ipk=2.237 rail=4.866
+RevE 1A gap=500ms vout_at_reconnect=0.000 vsg_at_reconnect=4.999 ipk=2.237 rail=4.867
+RevE 3A gap=1ms vout_at_reconnect=1.306 vsg_at_reconnect=7.629 ipk=20.162 rail=4.199
+RevE 3A gap=5ms vout_at_reconnect=0.009 vsg_at_reconnect=7.007 ipk=3.498 rail=4.821
+RevE 3A gap=20ms vout_at_reconnect=0.000 vsg_at_reconnect=5.395 ipk=3.498 rail=4.821
+RevE 3A gap=50ms vout_at_reconnect=0.000 vsg_at_reconnect=5.318 ipk=3.497 rail=4.821
+RevE 3A gap=100ms vout_at_reconnect=0.000 vsg_at_reconnect=5.185 ipk=3.498 rail=4.821
+RevE 3A gap=200ms vout_at_reconnect=0.000 vsg_at_reconnect=5.028 ipk=3.497 rail=4.821
+RevE 3A gap=500ms vout_at_reconnect=0.000 vsg_at_reconnect=4.999 ipk=3.497 rail=4.821
+RevD 1A gap=1ms vout_at_reconnect=3.176 vsg_at_reconnect=5.265 ipk=9.622 rail=4.620
+RevD 1A gap=5ms vout_at_reconnect=0.585 vsg_at_reconnect=5.350 ipk=8.652 rail=4.544
+RevD 1A gap=20ms vout_at_reconnect=0.001 vsg_at_reconnect=5.049 ipk=9.035 rail=4.527
+RevD 1A gap=50ms vout_at_reconnect=0.000 vsg_at_reconnect=4.999 ipk=9.023 rail=4.525
+RevD 1A gap=100ms vout_at_reconnect=0.000 vsg_at_reconnect=4.999 ipk=9.030 rail=4.527
+RevD 1A gap=200ms vout_at_reconnect=0.000 vsg_at_reconnect=4.999 ipk=9.030 rail=4.527
+RevD 1A gap=500ms vout_at_reconnect=0.000 vsg_at_reconnect=4.999 ipk=9.030 rail=4.527
+RevD 3A gap=1ms vout_at_reconnect=1.306 vsg_at_reconnect=6.123 ipk=8.533 rail=4.548
+RevD 3A gap=5ms vout_at_reconnect=0.009 vsg_at_reconnect=5.333 ipk=9.315 rail=4.512
+RevD 3A gap=20ms vout_at_reconnect=0.000 vsg_at_reconnect=5.035 ipk=9.333 rail=4.513
+RevD 3A gap=50ms vout_at_reconnect=0.000 vsg_at_reconnect=4.999 ipk=9.321 rail=4.511
+RevD 3A gap=100ms vout_at_reconnect=0.000 vsg_at_reconnect=4.999 ipk=9.320 rail=4.512
+RevD 3A gap=200ms vout_at_reconnect=0.000 vsg_at_reconnect=4.999 ipk=9.320 rail=4.512
+RevD 3A gap=500ms vout_at_reconnect=0.000 vsg_at_reconnect=4.999 ipk=9.320 rail=4.512

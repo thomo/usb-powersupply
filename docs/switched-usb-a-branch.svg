@@ -1,0 +1,45 @@
+<svg width="680" height="330" viewBox="0 150 680 330" role="img" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="12">
+<style>svg{color:#24292f}@media (prefers-color-scheme:dark){svg{color:#e6edf3}}</style>
+<title>Switched USB-A branch for the iPad: fuse, P-MOSFET Q201, driver Q202 and GPIO control from a Raspberry Pi</title>
+<g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 180H640"/>
+<path d="M80 180V240H110"/><path d="M194 240H240"/><path d="M350 240H470"/>
+<path d="M216 240V262"/><path d="M216 288V300H295"/><path d="M295 268V330"/>
+<path d="M545 268V288"/><path d="M531 288H559"/><path d="M536 292H554"/><path d="M541 296H549"/>
+<path d="M295 378V392"/><path d="M281 392H309"/><path d="M286 396H304"/><path d="M291 400H299"/>
+<path d="M240 354H40"/><path d="M40 180V290"/><path d="M40 316V380"/><path d="M40 406V424"/>
+<path d="M26 424H54"/><path d="M31 428H49"/><path d="M36 432H44"/>
+<path d="M150 354V410"/>
+</g>
+<g fill="currentColor"><circle cx="80" cy="180" r="3"/><circle cx="216" cy="240" r="3"/><circle cx="295" cy="300" r="3"/><circle cx="40" cy="354" r="3"/><circle cx="150" cy="354" r="3"/></g>
+<text x="340" y="171" text-anchor="middle" fill="currentColor">+5 V rail</text>
+<rect x="110" y="226" width="84" height="28" rx="4" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="152" y="240" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#633806">F2 3.15 A</text>
+<rect x="240" y="212" width="110" height="56" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="295" y="231" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#085041">Q201 AO4407A</text>
+<text x="295" y="251" text-anchor="middle" dominant-baseline="central" fill="#0F6E56">P-ch, high-side</text>
+<text x="232" y="232" text-anchor="end" fill="currentColor">S</text>
+<text x="358" y="232" fill="currentColor">D</text>
+<text x="303" y="284" fill="currentColor">G</text>
+<rect x="206" y="262" width="20" height="26" rx="3" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+<text x="196" y="282" text-anchor="end" fill="currentColor">R3 10 k</text>
+<text x="372" y="232" fill="currentColor">switched 5 V</text>
+<rect x="470" y="212" width="150" height="56" rx="6" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="545" y="231" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#2C2C2A">USB-A socket</text>
+<text x="545" y="251" text-anchor="middle" dominant-baseline="central" fill="#444441">iPad (switched port)</text>
+<text x="545" y="314" text-anchor="middle" fill="currentColor">common GND, thick wire</text>
+<text x="545" y="336" text-anchor="middle" fill="currentColor">optional Apple dividers:</text>
+<text x="545" y="352" text-anchor="middle" fill="currentColor">see the next drawing</text>
+<rect x="240" y="330" width="110" height="48" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="295" y="348" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#085041">Q202 2N7002</text>
+<text x="295" y="366" text-anchor="middle" dominant-baseline="central" fill="#0F6E56">N-ch driver</text>
+<rect x="30" y="290" width="20" height="26" rx="3" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+<rect x="30" y="380" width="20" height="26" rx="3" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+<text x="58" y="305" fill="currentColor">R4 51 k</text>
+<text x="58" y="395" fill="currentColor">R5 100 k</text>
+<rect x="84" y="410" width="150" height="48" rx="6" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="159" y="428" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#2C2C2A">Raspberry Pi GPIO</text>
+<text x="159" y="446" text-anchor="middle" dominant-baseline="central" fill="#444441">low = off, input = on</text>
+<text x="330" y="440" fill="currentColor">Q202 and R3 to R5: fitted on one board only</text>
+<text x="330" y="458" fill="currentColor">other branches: Q101 / Q201, gate tied to GND</text>
+</svg>

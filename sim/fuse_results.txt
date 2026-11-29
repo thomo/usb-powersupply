@@ -1,0 +1,19 @@
+fuse, wiring, other Pi A, Vout at 3 A for supply 5.0 / 5.1 / 5.2 V
+217 cold+clips 32m        50m 0 4.702 4.804 4.905
+217 cold+clips 32m        50m 3 4.550 4.652 4.753
+217 cold+clips 32m        25m 0 4.778 4.879 4.981
+217 cold+clips 32m        25m 3 4.702 4.804 4.905
+S501 cold+clips 47m       50m 0 4.657 4.758 4.859
+S501 cold+clips 47m       50m 3 4.504 4.606 4.707
+S501 cold+clips 47m       25m 0 4.733 4.834 4.935
+S501 cold+clips 47m       25m 3 4.657 4.758 4.859
+S501 hot estimate 65m     50m 0 4.602 4.703 4.805
+S501 hot estimate 65m     50m 3 4.449 4.551 4.653
+S501 hot estimate 65m     25m 0 4.678 4.779 4.880
+S501 hot estimate 65m     25m 3 4.602 4.703 4.805
+RevE no load peak 2.2 A, I2t over 60 ms 0.004 A2s
+RevE 1 A peak 2.8 A, I2t over 60 ms 0.060 A2s
+RevE 3 A peak 4.1 A, I2t over 60 ms 0.471 A2s
+RevD no load peak 13.0 A, I2t over 60 ms 0.020 A2s
+RevD 1 A peak 13.3 A, I2t over 60 ms 0.080 A2s
+RevD 3 A peak 13.7 A, I2t over 60 ms 0.515 A2s

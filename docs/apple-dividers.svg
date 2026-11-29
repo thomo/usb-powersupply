@@ -1,0 +1,33 @@
+<svg width="680" height="300" viewBox="0 0 680 300" role="img" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="12">
+<style>svg{color:#24292f}@media (prefers-color-scheme:dark){svg{color:#e6edf3}}</style>
+<title>Optional Apple 2.1 A resistor dividers on D+ and D- of the USB-A socket</title>
+<g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 40H470"/>
+<path d="M100 40V170"/>
+<path d="M100 90H140"/><path d="M180 90H470"/>
+<path d="M100 170H140"/><path d="M180 170H470"/>
+<path d="M230 90V110"/><path d="M230 136V150"/><path d="M218 150H242"/><path d="M222 154H238"/><path d="M226 158H234"/>
+<path d="M230 170V190"/><path d="M230 216V230"/><path d="M218 230H242"/><path d="M222 234H238"/><path d="M226 238H234"/>
+<path d="M470 250H400"/><path d="M400 250V258"/><path d="M390 258H410"/><path d="M394 262H406"/><path d="M398 266H402"/>
+</g>
+<g fill="currentColor"><circle cx="100" cy="40" r="3"/><circle cx="100" cy="90" r="3"/><circle cx="100" cy="170" r="3"/><circle cx="230" cy="90" r="3"/><circle cx="230" cy="170" r="3"/></g>
+<text x="40" y="30" fill="currentColor">VBUS (switched 5 V)</text>
+<rect x="140" y="80" width="40" height="20" rx="3" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+<text x="160" y="72" text-anchor="middle" fill="currentColor">R7 43 k</text>
+<rect x="220" y="110" width="20" height="26" rx="3" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+<text x="250" y="127" fill="currentColor">R8 51 k</text>
+<text x="330" y="84" fill="currentColor">D+ about 2.7 V</text>
+<rect x="140" y="160" width="40" height="20" rx="3" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+<text x="160" y="152" text-anchor="middle" fill="currentColor">R9 75 k</text>
+<rect x="220" y="190" width="20" height="26" rx="3" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+<text x="250" y="207" fill="currentColor">R10 51 k</text>
+<text x="330" y="164" fill="currentColor">D− about 2.0 V</text>
+<rect x="470" y="20" width="160" height="250" rx="6" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="480" y="40" dominant-baseline="central" fill="#444441">VBUS</text>
+<text x="480" y="90" dominant-baseline="central" fill="#444441">D+</text>
+<text x="480" y="170" dominant-baseline="central" fill="#444441">D−</text>
+<text x="480" y="250" dominant-baseline="central" fill="#444441">GND</text>
+<text x="550" y="130" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#2C2C2A">USB-A socket</text>
+<text x="550" y="150" text-anchor="middle" dominant-baseline="central" fill="#444441">to the iPad</text>
+<text x="40" y="290" fill="currentColor">Optional: leave R7 to R10 off if the iPad charges fine without them.</text>
+</svg>
